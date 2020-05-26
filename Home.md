@@ -2,6 +2,7 @@ Welcome to the Python wiki!
 
 - [NumPyのブロードキャスト（形状の自動変換）](https://note.nkmk.me/python-numpy-broadcasting/)
 - [NumPyで条件に応じた処理を行うnp.whereの使い方](https://note.nkmk.me/python-numpy-where/)
+- [2. Numpy array (配列) のコツ](https://japanichaos.appspot.com/NumpyArray.html)
 - [Python, Pillowで画像の一部をトリミング（切り出し/切り抜き）](https://note.nkmk.me/python-pillow-image-crop-trimming/)
 
 2.2. Numpy の先進的な機能
