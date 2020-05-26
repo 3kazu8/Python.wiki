@@ -4,6 +4,8 @@ Welcome to the Python wiki!
 - [NumPyのブロードキャストのメリットと解説](https://deepage.net/features/numpy-broadcasting.html)
 - [NumPyで条件に応じた処理を行うnp.whereの使い方](https://note.nkmk.me/python-numpy-where/)
 - [2. Numpy array (配列) のコツ](https://japanichaos.appspot.com/NumpyArray.html)
+- [NumPy配列ndarrayの生成 2015/06/22](https://hydrocul.github.io/wiki/numpy/ndarray-create.html)
+- [【保存版】NumPyでndarray型の配列を新規作成する方法まとめ](https://tanuhack.com/create-ndarray/)
 - [Python, Pillowで画像の一部をトリミング（切り出し/切り抜き）](https://note.nkmk.me/python-pillow-image-crop-trimming/)
 
 2.2. Numpy の先進的な機能
