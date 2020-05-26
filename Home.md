@@ -1,5 +1,7 @@
 Welcome to the Python wiki!
 
+[NumPyのブロードキャスト（形状の自動変換）](https://note.nkmk.me/python-numpy-broadcasting/)
+
 [Python, Pillowで画像の一部をトリミング（切り出し/切り抜き）](https://note.nkmk.me/python-pillow-image-crop-trimming/)
 
 2.2. Numpy の先進的な機能
